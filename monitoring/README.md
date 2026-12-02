@@ -4,18 +4,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Sverdlovsk Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-01 06:12 UTC, Sverdlovsk Oblast: Official Internet Portal of Legal Information (region66): 12 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-02 06:00 UTC, Sverdlovsk Oblast: Official Internet Portal of Legal Information (region66): 12 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Sverdlovsk Oblast: Official Internet Portal of Legal Information (region66)](http://publication.pravo.gov.ru/documents/block/region66) | `zakony-<year>/` | daily | 2026-12-01 06:12 UTC | no change | watched |
+| [Sverdlovsk Oblast: Official Internet Portal of Legal Information (region66)](http://publication.pravo.gov.ru/documents/block/region66) | `zakony-<year>/` | daily | 2026-12-02 06:00 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-02 06:00](checks/2026-12.md#ru-pravo-sverdlovsk-20261202t060019z) | pravo-sverdlovsk | 12 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-01 06:11](checks/2026-12.md#ru-pravo-sverdlovsk-20261201t061106z) | pravo-sverdlovsk | 12 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-30 05:58](checks/2026-11.md#ru-pravo-sverdlovsk-20261130t055826z) | pravo-sverdlovsk | 12 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-29 06:00](checks/2026-11.md#ru-pravo-sverdlovsk-20261129t060029z) | pravo-sverdlovsk | 12 | 0 | 0 | 0 | 0 (0) | no change | — |
