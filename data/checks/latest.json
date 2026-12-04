@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T06:17:48Z",
+ "generated": "2026-12-04T06:18:13Z",
  "latest": {
   "pravo-sverdlovsk|russia/sverdlovsk/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 1793,
     "source_in_scope": 1793
    },
-   "check_id": "ru-pravo-sverdlovsk-20261203T055725Z",
+   "check_id": "ru-pravo-sverdlovsk-20261204T055912Z",
    "commits": null,
    "corpus": "russia/sverdlovsk/acts",
    "error": null,
-   "finished": "2026-12-03T05:58:10Z",
+   "finished": "2026-12-04T06:00:19Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region66: 1793 law-type documents listed (every page read); 1793 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "1793 law-type documents in block region66; newest published 2026-11-25",
    "source": "pravo-sverdlovsk",
-   "started": "2026-12-03T05:57:25Z",
+   "started": "2026-12-04T05:59:12Z",
    "unexplained": 0,
    "update": {
     "parts": []
