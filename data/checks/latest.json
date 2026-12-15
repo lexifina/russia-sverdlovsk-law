@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-14T15:12:37Z",
+ "generated": "2026-12-15T15:11:31Z",
  "latest": {
   "pravo-sverdlovsk|russia/sverdlovsk/acts": {
-   "attempt": 9,
+   "attempt": 8,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-sverdlovsk-20261214T150651Z",
+   "check_id": "ru-pravo-sverdlovsk-20261215T150601Z",
    "commits": null,
    "corpus": "russia/sverdlovsk/acts",
    "error": "RuntimeError: russia-sverdlovsk-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-14T15:06:53Z",
+   "finished": "2026-12-15T15:06:03Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-sverdlovsk",
-   "started": "2026-12-14T15:06:51Z",
+   "started": "2026-12-15T15:06:01Z",
    "unexplained": 0,
    "verify": null
   }
