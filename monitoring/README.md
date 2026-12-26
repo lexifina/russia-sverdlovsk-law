@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Sverdlovsk Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-22 15:06 UTC, Sverdlovsk Oblast: Official Internet Portal of Legal Information (region66): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-26 21:10 UTC, Sverdlovsk Oblast: Official Internet Portal of Legal Information (region66): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,9 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-26 21:10](checks/2026-12.md#ru-pravo-sverdlovsk-20261226t211056z) | pravo-sverdlovsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 08:06](checks/2026-12.md#ru-pravo-sverdlovsk-20261223t080628z) | pravo-sverdlovsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 05:12](checks/2026-12.md#ru-pravo-sverdlovsk-20261223t051214z) | pravo-sverdlovsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 15:06](checks/2026-12.md#ru-pravo-sverdlovsk-20261222t150616z) | pravo-sverdlovsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 14:06](checks/2026-12.md#ru-pravo-sverdlovsk-20261222t140630z) | pravo-sverdlovsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 13:06](checks/2026-12.md#ru-pravo-sverdlovsk-20261222t130602z) | pravo-sverdlovsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -120,9 +123,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-11-29 06:00](checks/2026-11.md#ru-pravo-sverdlovsk-20261129t060029z) | pravo-sverdlovsk | 12 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-28 06:05](checks/2026-11.md#ru-pravo-sverdlovsk-20261128t060532z) | pravo-sverdlovsk | 12 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-27 05:54](checks/2026-11.md#ru-pravo-sverdlovsk-20261127t055455z) | pravo-sverdlovsk | 12 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-26 06:00](checks/2026-11.md#ru-pravo-sverdlovsk-20261126t060058z) | pravo-sverdlovsk | 12 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-25 06:36](checks/2026-11.md#ru-pravo-sverdlovsk-20261125t063646z) | pravo-sverdlovsk | 12 | 23 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-sverdlovsk-law/compare/0a87fb94b379...4b30cab2edb9) |
-| [2026-11-24 14:54](checks/2026-11.md#ru-pravo-sverdlovsk-20261124t145419z) | pravo-sverdlovsk | 12 | 0 | 0 | 0 | 0 (0) | no change | — |
 
 ## Check it yourself
 
