@@ -83,6 +83,12 @@
     "zakony-2026"
    ],
    "sha256": "a0c8ecd68d7203d04762ca9832257988f667eed48c8c978971b90c22d6a3c3c2"
+  },
+  "95-watch-2027-01-02.json": {
+   "acts": [
+    "zakony-2026"
+   ],
+   "sha256": "ac522fa9454def462f0d8f1f82d6efb9d9a357659c23f556cffb1536e6f8ec30"
   }
  },
  "schema": 1
